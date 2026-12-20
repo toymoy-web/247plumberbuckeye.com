@@ -255,6 +255,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .service-hero-early-call > a { max-inline-size: 100%; }
 .service-hero-early-call > .intake-call-default { display: inline-flex; align-items: center; min-height: 44px; padding: .55rem 1rem; background: #203f50; color: white; border: 2px solid white; border-radius: .5rem; text-decoration: none; font: inherit; font-weight: 700; }
 </style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body class="has-sticky-cta">
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -327,15 +332,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <img alt="General Plumbing Repair in Buckeye, AZ" class="service-hero-img" height="750" loading="eager" src="/img/services/general-plumbing-repair.webp" width="1600"/>
 </div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-x0" aria-labelledby="leadsmart-intake-x0-title">
 <h2 id="leadsmart-intake-x0-title">Mobile-home plumbing and plumbing vent repair</h2>
 <p>For a mobile or manufactured home plumbing repair, mention whether the failed line is accessible underneath. For plumbing vent repair, describe which drains gurgle or smell and what was running. Vent repair is different from clearing a blockage or replacing a supply line.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+17049511635">Call (704) 951-1635</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <span class="kick">Overview</span>
 <h2 class="h2-sub">General Plumbing Repair In Buckeye, AZ</h2>
