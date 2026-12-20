@@ -19,7 +19,7 @@
 <link href="/img/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/img/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/img/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -250,6 +250,15 @@
  }
 }
 </script>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
 </head>
 <body class="has-sticky-cta">
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -327,6 +336,8 @@
 <p class="para-gap mt-16">The community is organized into named districts. Marketside District sits near the I-10 end and mixes detached homes with a built-to-rent villa community. The Main Street District is the walkable core, with shops, restaurants, and multi-family homes. Victory is the 55-plus district in the northern foothills.</p>
 <p class="para-gap mt-16">Verrado's community FAQ says its water is supplied by EPCOR. Most other Buckeye addresses are billed by the City of Buckeye instead. If you are unsure which utility serves you, check your water statement before a service call, since it decides who to contact about a meter or main-line problem.</p>
 <span class="kick spaced">Services Offered</span>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17049511635">Call (704) 951-1635</a></section>
 <h2 class="h2-sub">Plumbing Work We Handle In Verrado</h2>
 <div class="localgrid">
 <div class="local"><h3>Water Heater Repair &amp; Replacement</h3><p>With more than two decades of building, water heater ages vary from street to street. We check the age and condition first, then recommend repair or replacement based on what we find.</p></div>

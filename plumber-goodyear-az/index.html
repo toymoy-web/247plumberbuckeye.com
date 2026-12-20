@@ -19,7 +19,7 @@
 <link href="/img/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/img/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/img/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -75,6 +75,15 @@
  ]
 }
 </script>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
 </head>
 <body class="has-sticky-cta">
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -158,6 +167,8 @@
 <iframe aria-label="Service area map: Goodyear, AZ" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Goodyear%2C%20AZ&amp;output=embed&amp;z=14" title="Service area map: Goodyear, AZ"></iframe>
 </div>
 <span class="kick spaced">Local Plumbing Challenges</span>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17049511635">Call (704) 951-1635</a></section>
 <h2 class="h2-sub">What Goodyear's Water And Soil Do To Plumbing</h2>
 <div class="boxgrid">
 <div class="sign"><h3 class="sign-title">Blended Water Supply</h3><p>Unlike Buckeye's pure groundwater, Goodyear blends Colorado River (CAP) water with groundwater. Hardness still runs moderate to very hard, reported anywhere from about 7 to 13 grains per gallon depending on which part of the city's supply reaches a given home.</p></div><div class="sign"><h3 class="sign-title">Desert Clay And Caliche Soil</h3><p>The same dense clay and caliche soil common across the West Valley shifts with moisture changes and puts stress on slab-embedded supply lines, a real factor in Estrella Mountain Ranch and Palm Valley's newer construction.</p></div><div class="sign"><h3 class="sign-title">Older Non-HOA Core</h3><p>Goodyear's historic downtown area, with cotton-field-era roots, has older homes with original plumbing that has generally seen more wear than the master-planned communities built since.</p></div><div class="sign"><h3 class="sign-title">Active-Adult Fixture Needs</h3><p>PebbleCreek's 55-plus households more often ask about accessible fixture heights, walk-in shower conversions, and lever-style faucet handles alongside standard repairs.</p></div>

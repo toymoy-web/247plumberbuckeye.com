@@ -19,7 +19,7 @@
 <link href="/img/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/img/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/img/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -225,6 +225,25 @@
  }
 }
 </script>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-hero-mobile-layout">
+.service-hero-early-call { display: none; }
+.service-hero-early-call.service-hero-call-all { display: block; margin-block: .65rem 1rem; }
+@media (max-width: 600px) { .service-hero-early-call { display: block; margin-block: .65rem 1rem; } }
+.service-hero-early-call > a { max-inline-size: 100%; }
+.service-hero-early-call > .intake-call-default { display: inline-flex; align-items: center; min-height: 44px; padding: .55rem 1rem; background: #203f50; color: white; border: 2px solid white; border-radius: .5rem; text-decoration: none; font: inherit; font-weight: 700; }
+</style>
 </head>
 <body class="has-sticky-cta">
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -282,6 +301,8 @@
 <div>
 <div class="crumb"><a href="/">Home</a> / <a href="/services/">Services</a> / Septic Tank Pumping</div>
 <h1>Septic Tank Pumping in Buckeye, AZ</h1>
+<div class="service-hero-early-call"><a class="btn" href="tel:+17049511635">Call (704) 951-1635</a></div>
+<p class="service-hero-intake">When you call, tell us the last pump-out date if you know it and whether you’ve noticed slow drains, odors or standing water.</p>
 <p>Pumping and inspection for septic systems on rural and outlying Buckeye properties.</p>
 <div class="chips"><span class="chip">Same-day service</span><span class="chip">System inspection included</span></div>
 </div>
@@ -300,6 +321,8 @@
 <h2 class="h2-sub">Septic Tank Pumping In Buckeye, AZ</h2>
 <p class="para-gap">Most of Buckeye's newer subdivisions connect to municipal sewer, but a real number of rural and outlying properties, particularly on larger lots at the edges of the city, still rely on a septic system. Regular pumping is the single most effective thing a homeowner can do to avoid a much larger repair.</p><p class="para-gap">We pump and inspect septic tanks, and we'll tell you honestly if we see signs the system needs more than routine maintenance, rather than either overselling additional work or missing a real problem while it's still small and manageable.</p>
 <span class="kick">Local Causes</span>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+17049511635">Call (704) 951-1635</a></section>
 <h2 class="h2-sub">Why This Happens In Buckeye</h2>
 <div class="boxgrid">
 <div class="sign"><h3 class="sign-title">Extended Pumping Intervals</h3><p>Some septic systems on larger rural Buckeye properties go longer between pumpings than recommended simply because the property is used seasonally or by a smaller household, which can let solids build up more than expected.</p></div><div class="sign"><h3 class="sign-title">Soil Conditions Affecting Drain Fields</h3><p>Desert clay and caliche soil can affect how well a septic system's drain field absorbs effluent, which is a real regional factor distinct from septic systems in different soil conditions.</p></div><div class="sign"><h3 class="sign-title">Heavy Household Water Use</h3><p>A septic system sized for a smaller household's typical use can reach capacity faster than expected if usage has increased, such as through added occupants or fixtures, or an extended stretch of guests staying at the property.</p></div>
