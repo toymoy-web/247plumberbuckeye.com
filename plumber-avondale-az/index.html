@@ -47,31 +47,46 @@
  "@context": "https://schema.org",
  "@type": "FAQPage",
  "mainEntity": [
- {
- "@type": "Question",
- "name": "Is emergency service available in Avondale?",
- "acceptedAnswer": { "@type": "Answer", "text": "Yes. Emergency dispatch is available around the clock in Avondale, including nights, weekends, and holidays, with no after-hours voicemail routing." }
- },{
- "@type": "Question",
- "name": "Do you cover every ZIP code in Avondale?",
- "acceptedAnswer": { "@type": "Answer", "text": "Yes, both of Avondale\u0027s ZIP codes are on our daily routes: 85323 covering the historic south side, Garden Lakes, Rancho Santa Fe, and Alamar near Phoenix Raceway, and 85392 covering the newer north side, including Crystal Gardens and Coldwater Springs." }
- },{
- "@type": "Question",
- "name": "Do you work near Phoenix Raceway and the Alamar community?",
- "acceptedAnswer": { "@type": "Answer", "text": "Yes, that area falls in 85323 and is part of our regular coverage." }
- },{
- "@type": "Question",
- "name": "Why do older Avondale homes need more water heater repairs?",
- "acceptedAnswer": { "@type": "Answer", "text": "A lot of 85323\u0027s established housing dates to the 1990s. Original tanks and heating elements at that age are simply due, especially combined with years of hard-water mineral exposure." }
- },{
- "@type": "Question",
- "name": "Do you handle commercial plumbing near Phoenix Raceway?",
- "acceptedAnswer": { "@type": "Answer", "text": "Yes, we cover both residential and commercial calls in the raceway corridor, including race-weekend surges in demand." }
- },{
- "@type": "Question",
- "name": "What ZIP code is the Alamar community in?",
- "acceptedAnswer": { "@type": "Answer", "text": "Alamar falls in 85323, the same ZIP as Avondale\u0027s historic downtown core, even though the master-plan itself is entirely new construction." }
- }
+  {
+   "@type": "Question",
+   "name": "Do you work near Phoenix Raceway and the Alamar community?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, that area falls in 85323 and is part of our regular coverage."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why do older Avondale homes need more water heater repairs?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A lot of 85323's established housing dates to the 1990s. Original tanks and heating elements at that age are simply due, especially combined with years of hard-water mineral exposure."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do you handle commercial plumbing near Phoenix Raceway?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, we cover both residential and commercial calls in the raceway corridor, including race-weekend surges in demand."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What ZIP code is the Alamar community in?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Alamar falls in 85323, the same ZIP as Avondale's historic downtown core, even though the master-plan itself is entirely new construction."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I need a permit to replace a water heater in Avondale?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In most cases yes. A water heater swap usually needs a plumbing permit and inspection, and the City of Avondale Development Services office can confirm what your job needs."
+   }
+  }
  ]
 }
 </script>
@@ -83,6 +98,15 @@
 .body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+
+.resgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:8px 0 26px}
+.res{background:#fff;border:1px solid var(--line,#e5e7eb);border-radius:14px;padding:16px 18px}
+.res h4{font-size:17px;margin:0 0 4px}
+.res p{font-size:14.5px;line-height:1.55;margin:0;opacity:.9}
+@media(max-width:768px){.resgrid{grid-template-columns:1fr}}
+
+.leadsmart-band{background:var(--soft,#f7f7f7)}
+.policy-disclosure{font-size:12.5px;line-height:1.6;opacity:.85;padding:14px 0}
 </style>
 </head>
 <body class="has-sticky-cta">
@@ -160,7 +184,7 @@
 <div class="sign"><h3 class="sign-title">Coverage</h3><p>Daily technician routes cover both of Avondale's ZIP codes, from the historic south side to the newer north side.</p>
 <div class="zips"><span class="zip">85323</span><span class="zip">85392</span></div>
 </div>
-<div class="sign"><h3 class="sign-title">Response</h3><p>Emergency dispatch available 24/7. Standard calls typically get a same-day window.</p></div>
+<div class="sign"><h3 class="sign-title">Response</h3><p>Emergency dispatch available 24/7. Standard calls get a realistic window when you call.</p></div>
 </div>
 <p class="para-gap mt-16">Avondale splits cleanly into two ZIP codes with two different plumbing profiles. The south side, 85323, covers the historic downtown core, Garden Lakes, and Rancho Santa Fe, along with the newer Alamar master-plan near Phoenix Raceway. Most of that established housing dates to the 1990s, which means original water heaters, valves, and supply lines are now well past the point where hard-water wear starts showing up as leaks and failures rather than just mineral buildup.</p><p class="para-gap mt-16">The north side, 85392, covers newer development including Crystal Gardens and Coldwater Springs, closer to the Palm Valley corridor shared with neighboring Goodyear. Plumbing here looks more like a typical new-build profile: builder rough-in loops without softeners installed, and slab leaks as the main hidden-damage risk rather than aging fixtures.</p><p class="para-gap mt-16">Phoenix Raceway, the mile-long NASCAR oval that anchors the south side, brings two race weekends a year and a steady stream of nearby commercial and hospitality plumbing work alongside the residential calls we get across both ZIP codes. Between the raceway corridor, the Alamar build-out, and the older established streets around it, few West Valley cities pack this much housing variety into one service area.</p><p class="para-gap mt-16">We also dispatch regularly into the neighboring 85353 Tolleson and 85338 Goodyear ZIP codes right next to Avondale, since the city lines here sit close together. Water heater repair and drain cleaning are the two calls that come up most from homes near those borders.</p>
 <div class="map-wrap">
@@ -201,14 +225,6 @@
 <h2 class="h2-sub">Questions From Avondale Homeowners</h2>
 <div class="faq">
 <div class="faq-item">
-<button class="faq-q"><span>Is emergency service available in Avondale?</span><span class="plus">+</span></button>
-<div class="faq-answer"><p>Yes. Emergency dispatch is available around the clock in Avondale, including nights, weekends, and holidays, with no after-hours voicemail routing.</p></div>
-</div>
-<div class="faq-item">
-<button class="faq-q"><span>Do you cover every ZIP code in Avondale?</span><span class="plus">+</span></button>
-<div class="faq-answer"><p>Yes, both of Avondale's ZIP codes are on our daily routes: 85323 covering the historic south side, Garden Lakes, Rancho Santa Fe, and Alamar near Phoenix Raceway, and 85392 covering the newer north side, including Crystal Gardens and Coldwater Springs.</p></div>
-</div>
-<div class="faq-item">
 <button class="faq-q"><span>Do you work near Phoenix Raceway and the Alamar community?</span><span class="plus">+</span></button>
 <div class="faq-answer"><p>Yes, that area falls in 85323 and is part of our regular coverage.</p></div>
 </div>
@@ -224,6 +240,10 @@
 <button class="faq-q"><span>What ZIP code is the Alamar community in?</span><span class="plus">+</span></button>
 <div class="faq-answer"><p>Alamar falls in 85323, the same ZIP as Avondale's historic downtown core, even though the master-plan itself is entirely new construction.</p></div>
 </div>
+<div class="faq-item">
+<button class="faq-q"><span>Do I need a permit to replace a water heater in Avondale?</span><span class="plus">+</span></button>
+<div class="faq-answer"><p>In most cases yes. A water heater swap usually needs a plumbing permit and inspection, and the City of Avondale Development Services office can confirm what your job needs.</p></div>
+</div>
 </div>
 <span class="kick spaced">Related Services</span>
 <h2 class="h2-sub">Often Booked Together</h2>
@@ -233,6 +253,7 @@
 <a href="/drain-cleaning-unclogging/"><b>Drain Cleaning &amp; Unclogging</b><span>24/7 dispatch</span></a>
 <a href="/slab-leak-detection-repair/"><b>Slab Leak Detection &amp; Repair</b><span>24/7 dispatch</span></a>
 </div>
+<span class="kick spaced">Local Resources</span><h2 class="h2-sub">Who To Call In Avondale</h2><p>Permit and utility contacts were checked in December 2026.</p><div class="resgrid"><div class="res"><h4>City of Avondale Building Safety</h4><p>Permits for water heater replacement, repiping and sewer work inside Avondale city limits go through the city.</p></div><div class="res"><h4>Your Water Provider</h4><p>More than one water company serves parts of the West Valley. Your water bill names the one for your Avondale address, and that is who to call about a break at the meter.</p></div><div class="res"><h4>APS Power</h4><p>APS serves most of the West Valley. Outage hotline: 602-371-3680. For a downed line, stay 100 feet away and call 911. If your bill says SRP, call SRP instead.</p></div><div class="res"><h4>Southwest Gas Emergency</h4><p>If you smell gas, leave the house, call 911, then Southwest Gas at 877-860-6020. Many newer homes here are all-electric.</p></div><div class="res"><h4>Arizona 811</h4><p>Call 811 before digging for a sewer or water line so buried lines get marked for free.</p></div></div>
 <span class="kick spaced">Nearby Cities</span>
 <h2 class="h2-sub">Also Serving</h2>
 <ul class="areas areas-2col">

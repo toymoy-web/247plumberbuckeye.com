@@ -227,6 +227,15 @@
 </script>
 <style id="service-hero-intake-layout">
 p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+
+.resgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:8px 0 26px}
+.res{background:#fff;border:1px solid var(--line,#e5e7eb);border-radius:14px;padding:16px 18px}
+.res h4{font-size:17px;margin:0 0 4px}
+.res p{font-size:14.5px;line-height:1.55;margin:0;opacity:.9}
+@media(max-width:768px){.resgrid{grid-template-columns:1fr}}
+
+.leadsmart-band{background:var(--soft,#f7f7f7)}
+.policy-disclosure{font-size:12.5px;line-height:1.6;opacity:.85;padding:14px 0}
 </style>
 <style id="body-dispatch-layout">
 .body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
